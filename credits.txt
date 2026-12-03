@@ -1,0 +1,77 @@
+# Media Credits & Licenses
+
+1. Moon Close-up & Crater Detail (LRO 4K)
+   - Files: assets/clips/a_moon_closeup_4k.mp4, assets/clips/h_moon_craters_clean_4k.mp4
+   - Source: NASA Scientific Visualization Studio (SVS 4619 - "Tour of the Moon 4K Redux")
+   - URL: https://svs.gsfc.nasa.gov/4619 (https://svs.gsfc.nasa.gov/vis/a000000/a004600/a004619/moontour_notitle_2160p30.mp4)
+   - License: Public Domain (NASA)
+
+2. Moon Full/Gibbous Disc (LRO 4K)
+   - File: assets/clips/g_moon_full_4k.mp4
+   - Source: NASA Scientific Visualization Studio (SVS 5587 - "Moon Phase and Libration, 2026")
+   - URL: https://svs.gsfc.nasa.gov/5587 (https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4)
+   - License: Public Domain (NASA)
+
+3. Lunar Surface & Earthrise (LRO / Apollo 8 4K)
+   - File: assets/clips/h_earthrise_4k.mp4
+   - Source: NASA Scientific Visualization Studio (SVS 4593 - "Earthrise in 4K")
+   - URL: https://svs.gsfc.nasa.gov/4593 (https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/earthrise_2160p30.mp4)
+   - License: Public Domain (NASA)
+
+4. India Himalayan Aerial (Pangong Tso Drone)
+   - File: assets/clips/b_pangong_drone_1080.webm
+   - Source: Wikimedia Commons ("Pangong Tso and Tso Moriri Lake Drone Video.webm")
+   - URL: https://commons.wikimedia.org/wiki/File:Pangong_Tso_and_Tso_Moriri_Lake_Drone_Video.webm
+   - License: CC BY 3.0
+
+5. India Golden Hour River (Narmada River Sunset)
+   - File: assets/clips/b_narmada_1080.webm
+   - Source: Wikimedia Commons ("Sunset over the Narmada River at Narmadapuram.webm")
+   - URL: https://commons.wikimedia.org/wiki/File:Sunset_over_the_Narmada_River_at_Narmadapuram.webm
+   - License: CC BY 4.0
+
+6. Taj Mahal Reflection Pool Video & Dawn Photograph
+   - Files: assets/clips/c_taj_mahal_1080.webm, assets/clips/c_taj_sunrise_photo.jpg
+   - Source: Wikimedia Commons ("Taj Mahal.webm" & "Taj Mahal sunrise.jpg")
+   - URL: https://commons.wikimedia.org/wiki/File:Taj_Mahal.webm | https://commons.wikimedia.org/wiki/File:Taj_Mahal_sunrise.jpg
+   - License: CC BY-SA 4.0
+
+7. Indian City Lights at Night (Bhopal Night Panorama & Mumbai Skyline)
+   - Files: assets/clips/d_bhopal_night_1080.webm, assets/clips/d_mumbai_skyline_photo.jpg
+   - Source: Wikimedia Commons ("Night landscape of Bhopal city.webm" & "Mumbai Skyline Marine Drive Night.jpg")
+   - URL: https://commons.wikimedia.org/wiki/File:Night_landscape_of_Bhopal_city.webm | https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg
+   - License: CC BY-SA 4.0
+
+8. Earth Night Lights Over Asia (Suomi NPP VIIRS)
+   - File: assets/clips/e_asia_night_1080.mp4
+   - Source: NASA Scientific Visualization Studio (SVS 4019 - "Unprecedented New Look at Our Planet at Night")
+   - URL: https://svs.gsfc.nasa.gov/4019 (https://svs.gsfc.nasa.gov/vis/a000000/a004000/a004019/earthAtNightAsia_1080.mp4)
+   - License: Public Domain (NASA)
+
+9. ISS Night Pass Over Eastern Europe to Southeastern Asia
+   - File: assets/clips/e_iss_asia_night.ogv
+   - Source: NASA Johnson Space Center / Wikimedia Commons ("Eastern Europe to Southeastern Asia at Night.ogv")
+   - URL: https://commons.wikimedia.org/wiki/File:Eastern_Europe_to_Southeastern_Asia_at_Night.ogv
+   - License: Public Domain (NASA)
+
+10. ISS 4K Earth Observations & Atmosphere Limb Glow
+    - Files: assets/clips/e_iss_obs_4k.mp4, assets/clips/f_iss_view_4k.mp4
+    - Source: NASA Scientific Visualization Studio (SVS 30771 - "4K Video from the ISS")
+    - URL: https://svs.gsfc.nasa.gov/30771
+    - License: Public Domain (NASA)
+
+11. Whole Earth Spinning with Atmosphere & Night Lights (4K)
+    - File: assets/clips/f_earth_spin_4k.webm
+    - Source: NASA Scientific Visualization Studio (SVS 5570)
+    - URL: https://commons.wikimedia.org/wiki/File:Spinning_Earth_with_clouds,_atmosphere,_and_night_lights_(SVS5570).webm
+    - License: Public Domain (NASA)
+
+12. Deep Star-Field Photograph (Hubble Ultra Deep Field)
+    - File: assets/clips/i_starfield_hubble.jpg
+    - Source: NASA / ESA Hubble Space Telescope (heic0611b)
+    - URL: https://esahubble.org/images/heic0611b/ (https://cdn.esahubble.org/archives/images/publicationjpg/heic0611b.jpg)
+    - License: CC BY 4.0 / Public Domain (NASA/ESA)
+
+13. Audio Score
+    - File: assets/audio/score_final.wav (sourced from https://music.youtube.com/watch?v=fN8pJ1eWZLA&drli=1)
+    - Title: "CHITTY KUDIYE" (uploader: jrp_creative_works) — user-supplied YouTube Music link, loudness-normalized to -14 LUFS.

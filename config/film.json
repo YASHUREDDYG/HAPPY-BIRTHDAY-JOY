@@ -1,0 +1,17 @@
+{
+  "fps": 24,
+  "durationSeconds": 97,
+  "photoFile": "photo.jpg",
+  "musicFile": "audio/score_final.wav",
+  "letterFile": "config/letter.txt",
+  "openingLine1": "Some people love the Moon.",
+  "openingLine2": "Joy, this one is for you.",
+  "subtitles": [
+    "Some people come into your life by chance...",
+    "...and somehow your heart already knows it can trust them.",
+    "That's what happened when I met you, Joy.",
+    "Like the Moon, you are a calm light that doesn't ask for attention,",
+    "yet makes even the darkest nights feel safer."
+  ],
+  "finalTitle": "Thank you, YASHU"
+}

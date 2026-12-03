@@ -1,0 +1,29 @@
+{
+  "fps": 24,
+  "durationSeconds": 97,
+  "photoFile": "photo.jpg",
+  "musicFile": "audio/score_final.wav",
+  "letterFile": "config/letter.txt",
+  "openingLine1": "Some people love the Moon.",
+  "openingLine2": "Joy, this one is for you.",
+  "subtitles": [
+    "Some people come into your life by chance...",
+    "...and somehow your heart already knows it can trust them.",
+    "That's what happened when I met you, Joy.",
+    "Like the Moon, you are a calm light that doesn't ask for attention,",
+    "yet makes even the darkest nights feel safer."
+  ],
+  "finalTitle": "Thank you, YASHU",
+  "letterParagraphs": [
+    "Dear Joy,",
+    "We met almost by chance, and I still can't explain why, but from the very beginning something in me felt: this is a person I can trust.",
+    "You love the Moon, and the more I think about it, the more it suits you. The Moon doesn't shout. It simply shows up, steady and quiet, and somehow the night feels kinder because of it. That's the kind of presence you are.",
+    "On your birthday, I hope the year ahead is as gentle and bright as moonlight, and that every dream you carry gets closer to you, one phase at a time.",
+    "I'm really glad our paths crossed.",
+    "Happy Birthday, Joy!",
+    "Thank you,\nYASHU"
+  ],
+  "hasPhoto": false,
+  "photoWidth": 1080,
+  "photoHeight": 1350
+}
